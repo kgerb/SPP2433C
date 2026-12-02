@@ -1,0 +1,548 @@
+{
+  "campaign": {
+    "id": "freiburg-2026-04",
+    "title": "Working Group C",
+    "subtitle": "Thermal, structural, water and radar observations: two days in April and a radar flight on 22 September 2026",
+    "center": [
+      7.8727,
+      48.09635
+    ],
+    "days": {
+      "day-1": {
+        "label": "27.4",
+        "date": "27 April 2026"
+      },
+      "day-2": {
+        "label": "28.4",
+        "date": "28 April 2026"
+      },
+      "sep-2026": {
+        "label": "22.9",
+        "date": "22 September 2026 (C4 radar)"
+      }
+    }
+  },
+  "layers": [
+    {
+      "id": "c5-water-samples",
+      "title": "Water-quality samples",
+      "description": "Temperature, pH, conductivity, ammonium, nitrate, and phosphate.",
+      "projectId": "C5",
+      "kind": "points",
+      "days": [
+        "day-1",
+        "day-2"
+      ],
+      "color": "#67e8f9",
+      "defaultVisible": true,
+      "defaultOpacity": 1,
+      "dataUrl": "/local-data/c5/water-samples.geojson",
+      "bounds": [
+        7.8714253317172105,
+        48.09551145859123,
+        7.873129055023313,
+        48.09699432289092
+      ],
+      "elevation": 217
+    },
+    {
+      "id": "c5-flight-tracks",
+      "title": "UAV trajectories",
+      "description": "GPS trajectories parsed from the C5 ArduPilot logs.",
+      "projectId": "C5",
+      "kind": "track",
+      "days": [
+        "day-1",
+        "day-2"
+      ],
+      "color": "#22d3ee",
+      "defaultVisible": true,
+      "defaultOpacity": 0.9,
+      "dataUrl": "/local-data/c5/flight-tracks.geojson",
+      "bounds": [
+        7.8714253317172105,
+        48.09551145859123,
+        7.873129055023313,
+        48.09699432289092
+      ],
+      "elevation": 220
+    },
+    {
+      "id": "c2-orthophoto-day-1",
+      "title": "Orthophoto \u00b7 Day 1",
+      "description": "C2 spatial reference image.",
+      "projectId": "C2",
+      "kind": "raster",
+      "days": [
+        "day-1"
+      ],
+      "color": "#d4e2d8",
+      "defaultVisible": true,
+      "defaultOpacity": 0.9,
+      "dataUrl": "/local-data/c2/day-1/orthophoto.png",
+      "bounds": [
+        7.8714253317172105,
+        48.09565131181996,
+        7.873084610686419,
+        48.09699432289092
+      ],
+      "elevation": 215.5
+    },
+    {
+      "id": "c2-temperature-day-1",
+      "title": "Thermal mosaic \u00b7 Day 1",
+      "description": "Aligned C2 temperature surface.",
+      "projectId": "C2",
+      "kind": "raster",
+      "days": [
+        "day-1"
+      ],
+      "color": "#fb7185",
+      "defaultVisible": true,
+      "defaultOpacity": 0.65,
+      "dataUrl": "/local-data/c2/day-1/temperature.png",
+      "analysisUrl": "/local-data/c2/day-1/temperature.corrected.tif",
+      "analysisBands": [
+        "temperatureC"
+      ],
+      "bounds": [
+        7.8714253317172105,
+        48.09565131181996,
+        7.873084610686419,
+        48.09699432289092
+      ],
+      "elevation": 215.7
+    },
+    {
+      "id": "c2-orthophoto-day-2",
+      "title": "Orthophoto \u00b7 Day 2",
+      "description": "C2 spatial reference image.",
+      "projectId": "C2",
+      "kind": "raster",
+      "days": [
+        "day-2"
+      ],
+      "color": "#d4e2d8",
+      "defaultVisible": true,
+      "defaultOpacity": 0.9,
+      "dataUrl": "/local-data/c2/day-2/orthophoto.png",
+      "bounds": [
+        7.871636344559999,
+        48.09551145859123,
+        7.873129055023313,
+        48.09657720148788
+      ],
+      "elevation": 215.9
+    },
+    {
+      "id": "c2-temperature-day-2",
+      "title": "Thermal mosaic \u00b7 Day 2",
+      "description": "Aligned C2 temperature surface.",
+      "projectId": "C2",
+      "kind": "raster",
+      "days": [
+        "day-2"
+      ],
+      "color": "#f97316",
+      "defaultVisible": true,
+      "defaultOpacity": 0.55,
+      "dataUrl": "/local-data/c2/day-2/temperature.png",
+      "analysisUrl": "/local-data/c2/day-2/temperature.corrected.tif",
+      "analysisBands": [
+        "temperatureC"
+      ],
+      "bounds": [
+        7.871636344559999,
+        48.09551145859123,
+        7.873129055023313,
+        48.09657720148788
+      ],
+      "elevation": 216.1
+    },
+    {
+      "id": "c3-flight-day-1",
+      "title": "LiDAR flight \u00b7 Day 1",
+      "description": "C3 Flug_260427 point cloud.",
+      "projectId": "C3",
+      "kind": "point-cloud",
+      "days": [
+        "day-1"
+      ],
+      "color": "#a7f3d0",
+      "defaultVisible": true,
+      "defaultOpacity": 1,
+      "bounds": [
+        7.87118,
+        48.09542,
+        7.87419,
+        48.09733
+      ]
+    },
+    {
+      "id": "c3-flight-day-2",
+      "title": "LiDAR flight, segmented \u00b7 Day 2",
+      "description": "C3 AKC_260428 flight of 28 April (89.7 million points; ETRS89 / UTM 32N), segmented into trees with ForestMamba. Colour options: one colour per tree (grey = no tree), height, chlorophyll from the preliminary LeafH2O broadleaf model (69 + 78.2 \u00d7 calibrated 1064/532 nm ratio, mg/m\u00b2, held-out error 77 mg/m\u00b2 at the LeafH2O site) or the calibrated ratio itself. Calibration: C3's reflectance delivery, the same-day reference panels on the meadow and the current LeafH2O curves (ADR 0020).",
+      "projectId": "C3",
+      "kind": "point-cloud",
+      "days": [
+        "day-2"
+      ],
+      "color": "#6ee7b7",
+      "defaultVisible": true,
+      "defaultOpacity": 1,
+      "bounds": [
+        7.87115,
+        48.09538,
+        7.87423,
+        48.09736
+      ],
+      "elevation": 216,
+      "pointCloudUrl": "/local-data/c3/akc-260428/metadata.json",
+      "pointCloudBaseUrl": "/local-data/c3/akc-260428/",
+      "pointCloudAttributes": [
+        {
+          "name": "intensity",
+          "label": "Intensity",
+          "min": 0,
+          "max": 60403
+        },
+        {
+          "name": "return number",
+          "label": "Return number",
+          "min": 0,
+          "max": 0
+        },
+        {
+          "name": "number of returns",
+          "label": "Number of returns",
+          "min": 0,
+          "max": 0
+        },
+        {
+          "name": "classification",
+          "label": "Classification",
+          "min": 0,
+          "max": 0
+        },
+        {
+          "name": "scan angle rank",
+          "label": "Scan angle rank",
+          "min": 0,
+          "max": 0
+        },
+        {
+          "name": "user data",
+          "label": "User data",
+          "min": 0,
+          "max": 0
+        },
+        {
+          "name": "point source id",
+          "label": "Point source id",
+          "min": 0,
+          "max": 0
+        },
+        {
+          "name": "PredInstance_FM",
+          "label": "PredInstance FM",
+          "min": 0,
+          "max": 136
+        },
+        {
+          "name": "PredSemantic_FM",
+          "label": "PredSemantic FM",
+          "min": 0,
+          "max": 2
+        },
+        {
+          "name": "tree_color",
+          "label": "Tree color",
+          "min": 0,
+          "max": 12
+        },
+        {
+          "name": "tree_chl",
+          "label": "Tree chl",
+          "min": -1,
+          "max": 413
+        },
+        {
+          "name": "tree_ratio",
+          "label": "Tree ratio",
+          "min": -1,
+          "max": 4.4062
+        }
+      ],
+      "defaultPointCloudAttribute": "tree_chl"
+    },
+    {
+      "id": "c3-trajectory-day-2",
+      "title": "LiDAR drone trajectory \u00b7 Day 2",
+      "description": "Trajectory of C3's LiDAR drone on 28 April (08:14-08:34 UTC), from the SBG navigation export on the C3 SFTP, 2 Hz, heights in NHN, drawn at flight altitude with take-off and landing points; C3 registration shift applied as for the clouds.",
+      "projectId": "C3",
+      "kind": "track",
+      "days": [
+        "day-2"
+      ],
+      "color": "#f3dd88",
+      "defaultVisible": false,
+      "defaultOpacity": 1,
+      "dataUrl": "/local-data/c3/trajectory-260428.geojson",
+      "bounds": [
+        7.8714253317172105,
+        48.09551145859123,
+        7.873129055023313,
+        48.09699432289092
+      ]
+    },
+    {
+      "id": "c3-trajectory-day-1",
+      "title": "LiDAR drone trajectory \u00b7 Day 1",
+      "description": "Trajectory of C3's LiDAR drone on 27 April (09:47-10:07 UTC), from C3's SBG navigation export (delivered 21-22 Oct 2026), 2 Hz, heights in NHN, drawn at flight altitude with take-off and landing points. Placed as delivered (the C3 registration shift was measured on 28 April).",
+      "projectId": "C3",
+      "kind": "track",
+      "days": [
+        "day-1"
+      ],
+      "color": "#e2b85c",
+      "defaultVisible": false,
+      "defaultOpacity": 1,
+      "dataUrl": "/local-data/c3/trajectory-260427.geojson",
+      "bounds": [
+        7.8714253317172105,
+        48.09551145859123,
+        7.873129055023313,
+        48.09699432289092
+      ]
+    },
+    {
+      "id": "c3-trajectory-wiese-day-2",
+      "title": "Meadow scan trajectory \u00b7 Day 2",
+      "description": "Trajectory of C3's LiDAR drone over the meadow on 28 April (11:58-12:18 UTC), from C3's SBG navigation export (delivered 21-22 Oct 2026), 2 Hz, heights in NHN, drawn at flight altitude with take-off and landing points; C3 registration shift applied as for the meadow cloud.",
+      "projectId": "C3",
+      "kind": "track",
+      "days": [
+        "day-2"
+      ],
+      "color": "#c9e27a",
+      "defaultVisible": false,
+      "defaultOpacity": 1,
+      "dataUrl": "/local-data/c3/trajectory-260428-wiese.geojson",
+      "bounds": [
+        7.8714253317172105,
+        48.09551145859123,
+        7.873129055023313,
+        48.09699432289092
+      ]
+    },
+    {
+      "id": "c3-qsm-day-2",
+      "title": "Tree models (QSM) \u00b7 Day 2",
+      "description": "Quantitative structure models of the 28 April flight from RayCloudTools (rayextract trees, RCT 1.2.2): stems and branches as cylinders; trees from 3 m, segments from 1.5 cm radius.",
+      "projectId": "C3",
+      "kind": "qsm",
+      "days": [
+        "day-2"
+      ],
+      "color": "#8a5a2e",
+      "defaultVisible": false,
+      "defaultOpacity": 1,
+      "dataUrl": "/local-data/c3/qsm-260428.json",
+      "bounds": [
+        7.8714253317172105,
+        48.09551145859123,
+        7.873129055023313,
+        48.09699432289092
+      ]
+    },
+    {
+      "id": "c3-wiese-day-2",
+      "title": "Meadow scan, segmented \u00b7 Day 2",
+      "description": "C3 meadow (Wiese) scan of 28 April (36.7 million points), aligned to the campaign footprint and segmented into trees with ForestMamba; one colour per tree, grey = no tree. The reflectance panels are cut out.",
+      "projectId": "C3",
+      "kind": "point-cloud",
+      "days": [
+        "day-2"
+      ],
+      "color": "#34d399",
+      "defaultVisible": true,
+      "defaultOpacity": 1,
+      "bounds": [
+        7.87105,
+        48.09536,
+        7.87293,
+        48.09649
+      ],
+      "elevation": 216,
+      "pointCloudUrl": "/local-data/c3/wiese/metadata.json",
+      "pointCloudBaseUrl": "/local-data/c3/wiese/",
+      "pointCloudAttributes": [
+        {
+          "name": "intensity",
+          "label": "Intensity",
+          "min": 0,
+          "max": 65535
+        },
+        {
+          "name": "return number",
+          "label": "Return number",
+          "min": 0,
+          "max": 0
+        },
+        {
+          "name": "number of returns",
+          "label": "Number of returns",
+          "min": 0,
+          "max": 0
+        },
+        {
+          "name": "classification",
+          "label": "Classification",
+          "min": 0,
+          "max": 0
+        },
+        {
+          "name": "scan angle rank",
+          "label": "Scan angle rank",
+          "min": 0,
+          "max": 0
+        },
+        {
+          "name": "user data",
+          "label": "User data",
+          "min": 0,
+          "max": 0
+        },
+        {
+          "name": "point source id",
+          "label": "Point source id",
+          "min": 0,
+          "max": 0
+        },
+        {
+          "name": "PredInstance_FM",
+          "label": "PredInstance FM",
+          "min": 0,
+          "max": 34
+        },
+        {
+          "name": "tree_color",
+          "label": "Tree color",
+          "min": 0,
+          "max": 12
+        }
+      ],
+      "defaultPointCloudAttribute": "tree_color"
+    },
+    {
+      "id": "c3-wiese-reflectance-day-2",
+      "title": "Meadow reflectance, calibrated \u00b7 Day 2",
+      "description": "C3 meadow scan (C3's reflectance delivery of 22 October), reflectance calibrated with the five reference panels on the meadow (current LeafH2O calibration, ADR 0020: C3's distance and encoder correction, shared panel curves, this scan's panel terms). The panels are cut out. Colour: 1st\u201399th percentile display stretch; click reports the value in %.",
+      "projectId": "C3",
+      "kind": "point-cloud",
+      "days": [
+        "day-2"
+      ],
+      "color": "#a3e635",
+      "defaultVisible": false,
+      "defaultOpacity": 1,
+      "bounds": [
+        7.87105,
+        48.09536,
+        7.87293,
+        48.09649
+      ],
+      "elevation": 216,
+      "pointCloudUrl": "/local-data/c3/wiese-reflectance-20261102/metadata.json",
+      "pointCloudBaseUrl": "/local-data/c3/wiese-reflectance-20261102/",
+      "pointCloudAttributes": [
+        {
+          "name": "intensity",
+          "label": "Intensity",
+          "min": 0,
+          "max": 60281
+        },
+        {
+          "name": "return number",
+          "label": "Return number",
+          "min": 0,
+          "max": 0
+        },
+        {
+          "name": "number of returns",
+          "label": "Number of returns",
+          "min": 0,
+          "max": 0
+        },
+        {
+          "name": "classification",
+          "label": "Classification",
+          "min": 0,
+          "max": 0
+        },
+        {
+          "name": "scan angle rank",
+          "label": "Scan angle rank",
+          "min": 0,
+          "max": 0
+        },
+        {
+          "name": "user data",
+          "label": "User data",
+          "min": 0,
+          "max": 0
+        },
+        {
+          "name": "point source id",
+          "label": "Point source id",
+          "min": 0,
+          "max": 0
+        },
+        {
+          "name": "Reflectance",
+          "label": "Reflectance",
+          "min": 0,
+          "max": 2908.17
+        }
+      ],
+      "defaultPointCloudAttribute": "Reflectance"
+    }
+  ],
+  "projects": [
+    {
+      "id": "C1",
+      "title": "Far-red chlorophyll fluorescence imaging",
+      "summary": "UAV imaging for observing plant photosynthetic performance and stress.",
+      "interactive": true,
+      "officialUrl": "https://www.uni-bremen.de/spp-2433/projekte"
+    },
+    {
+      "id": "C2",
+      "title": "CoPyro temperature imaging",
+      "summary": "Lensless, quantitative, emissivity-independent temperature measurement.",
+      "interactive": true,
+      "officialUrl": "https://www.uni-bremen.de/spp-2433/projekte"
+    },
+    {
+      "id": "C3",
+      "title": "Two-wavelength LiDAR",
+      "summary": "Three-dimensional measurements related to vegetation leaf water content.",
+      "interactive": true,
+      "officialUrl": "https://www.uni-bremen.de/spp-2433/projekte"
+    },
+    {
+      "id": "C4",
+      "title": "Digital radar for soil-water sensing",
+      "summary": "Measured at a separate site in June; not shown in this release.",
+      "interactive": false,
+      "officialUrl": "https://www.uni-bremen.de/spp-2433/projekte"
+    },
+    {
+      "id": "C5",
+      "title": "Water nutrient sensing",
+      "summary": "Geolocated water chemistry observations collected with a UAV platform.",
+      "interactive": true,
+      "officialUrl": "https://www.uni-bremen.de/spp-2433/projekte"
+    }
+  ]
+}
