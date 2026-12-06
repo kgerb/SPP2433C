@@ -68,19 +68,98 @@
       "elevation": 220
     },
     {
-      "id": "c1-flight-tracks",
-      "title": "C1 drone trajectories",
-      "description": "GPS tracks of the C1 drone from its PX4 flight logs (no RTK), 2 Hz, placed as logged; heights above take-off plus the C3 terrain model. 28 April 10:34-10:46 UTC carried the C1 SIF and RGB cameras; all five flights carried C2's thermal camera.",
+      "id": "c1-flight-260427-1300",
+      "title": "C1 drone flight · 27 April 13:00",
+      "description": "GPS track of the C1 drone from its PX4 flight log log_76 (no RTK), 2 Hz, placed as logged; heights above take-off plus the C3 terrain model. Take-off 27 April 13:00 CEST.",
       "projectId": "C1",
       "kind": "track",
       "days": [
-        "day-1",
+        "day-1"
+      ],
+      "color": "#009E73",
+      "defaultVisible": false,
+      "defaultOpacity": 1,
+      "dataUrl": "/local-data/c1/flight-260427-1300.geojson",
+      "bounds": [
+        7.8714253317172105,
+        48.09551145859123,
+        7.873129055023313,
+        48.09699432289092
+      ]
+    },
+    {
+      "id": "c1-flight-260427-1343",
+      "title": "C1 drone flight · 27 April 13:43",
+      "description": "GPS track of the C1 drone from its PX4 flight log log_77 (no RTK), 2 Hz, placed as logged; heights above take-off plus the C3 terrain model. Take-off 27 April 13:43 CEST.",
+      "projectId": "C1",
+      "kind": "track",
+      "days": [
+        "day-1"
+      ],
+      "color": "#009E73",
+      "defaultVisible": false,
+      "defaultOpacity": 1,
+      "dataUrl": "/local-data/c1/flight-260427-1343.geojson",
+      "bounds": [
+        7.8714253317172105,
+        48.09551145859123,
+        7.873129055023313,
+        48.09699432289092
+      ]
+    },
+    {
+      "id": "c1-flight-260427-1424",
+      "title": "C1 drone flight · 27 April 14:24",
+      "description": "GPS track of the C1 drone from its PX4 flight log log_78 (no RTK), 2 Hz, placed as logged; heights above take-off plus the C3 terrain model. Take-off 27 April 14:24 CEST.",
+      "projectId": "C1",
+      "kind": "track",
+      "days": [
+        "day-1"
+      ],
+      "color": "#009E73",
+      "defaultVisible": false,
+      "defaultOpacity": 1,
+      "dataUrl": "/local-data/c1/flight-260427-1424.geojson",
+      "bounds": [
+        7.8714253317172105,
+        48.09551145859123,
+        7.873129055023313,
+        48.09699432289092
+      ]
+    },
+    {
+      "id": "c1-flight-260428-1233",
+      "title": "C1 drone flight · 28 April 12:33",
+      "description": "GPS track of the C1 drone from its PX4 flight log log_79 (no RTK), 2 Hz, placed as logged; heights above take-off plus the C3 terrain model. Take-off 28 April 12:33 CEST. Carried the C1 SIF and RGB cameras.",
+      "projectId": "C1",
+      "kind": "track",
+      "days": [
         "day-2"
       ],
       "color": "#009E73",
       "defaultVisible": false,
       "defaultOpacity": 1,
-      "dataUrl": "/local-data/c1/flight-tracks.geojson",
+      "dataUrl": "/local-data/c1/flight-260428-1233.geojson",
+      "bounds": [
+        7.8714253317172105,
+        48.09551145859123,
+        7.873129055023313,
+        48.09699432289092
+      ]
+    },
+    {
+      "id": "c1-flight-260428-1431",
+      "title": "C1 drone flight · 28 April 14:31",
+      "description": "GPS track of the C1 drone from its PX4 flight log log_80 (no RTK), 2 Hz, placed as logged; heights above take-off plus the C3 terrain model. Take-off 28 April 14:31 CEST.",
+      "projectId": "C1",
+      "kind": "track",
+      "days": [
+        "day-2"
+      ],
+      "color": "#009E73",
+      "defaultVisible": false,
+      "defaultOpacity": 1,
+      "dataUrl": "/local-data/c1/flight-260428-1431.geojson",
       "bounds": [
         7.8714253317172105,
         48.09551145859123,
